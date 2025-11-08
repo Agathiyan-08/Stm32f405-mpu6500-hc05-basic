@@ -1,0 +1,13 @@
+../Core/Src/main.c:106:6:MPU_Write_Register	1
+../Core/Src/main.c:123:6:MPU_Read_Registers	1
+../Core/Src/main.c:145:6:MPU_Initialize	3
+../Core/Src/main.c:207:6:MPU_Parse_Data	1
+../Core/Src/main.c:226:6:MPU_Transmit_Bluetooth	1
+../Core/Src/main.c:248:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/main.c:267:6:HAL_UART_RxCpltCallback	6
+../Core/Src/main.c:303:5:main	1
+../Core/Src/main.c:352:6:SystemClock_Config	3
+../Core/Src/main.c:398:13:MX_SPI1_Init	2
+../Core/Src/main.c:436:13:MX_USART3_UART_Init	2
+../Core/Src/main.c:469:13:MX_GPIO_Init	1
+../Core/Src/main.c:524:6:Error_Handler	1
